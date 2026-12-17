@@ -1,0 +1,6 @@
+version: "0.1.0"
+description: "Compact hybrid CBOR tag, telemetry, multi-channel audio meter, and command bus for MCU and .NET"
+license: "MIT"
+url: "https://github.com/NaBrIks/NaTagBus"
+dependencies:
+  idf: ">=5.3,<7.0"

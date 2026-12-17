@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>NaTagBus.Tests</RootNamespace>
+    <AssemblyName>NaTagBus.Tests</AssemblyName>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\NaTagBus\NaTagBus.csproj" />
+    <None Include="..\..\contracts\test-vectors-v1.json" Link="contracts\test-vectors-v1.json" CopyToOutputDirectory="PreserveNewest" Condition="Exists('..\..\contracts\test-vectors-v1.json')" />
+  </ItemGroup>
+</Project>

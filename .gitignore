@@ -1,0 +1,15 @@
+# Local environment, build artifacts, and NuGet outputs
+local/
+build/
+.publish/
+.vs/
+.vscode/
+bin/
+obj/
+artifacts/
+.artifacts/
+*.nupkg
+*.snupkg
+*.user
+*.suo
+CMakeUserPresets.json

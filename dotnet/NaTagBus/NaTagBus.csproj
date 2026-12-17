@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <PackageId>NaTagBus</PackageId>
+    <RootNamespace>NaTagBus</RootNamespace>
+    <AssemblyName>NaTagBus</AssemblyName>
+    <IsPackable>true</IsPackable>
+    <Description>Universal hybrid CBOR tag, multi-channel audio meter, MQTT bridge, and telemetry/command bus primitives for .NET and embedded controllers.</Description>
+    <PackageTags>cbor;mqtt;iot;telemetry;audio-meter;dmx;esp32;natagbus;nabriks</PackageTags>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>$(NoWarn);CS1591</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="System.Formats.Cbor" Version="11.0.1" />
+    <None Include="..\..\README.md" Pack="true" PackagePath="\" />
+    <None Include="..\..\LICENSE" Pack="true" PackagePath="\" />
+  </ItemGroup>
+</Project>
